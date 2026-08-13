@@ -1,2 +1,2 @@
-streamlit
-matplotlib
+streamlit>=1.20.0
+matplotlib>=3.5.0
